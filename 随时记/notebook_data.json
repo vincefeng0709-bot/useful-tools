@@ -1,0 +1,4 @@
+{
+    "使用 Claude 的一些小技巧": "调用官方的skills（brand-guidelines），将已有的文档按照Claude官方的文档格式进行编写，在终端调用这样的指令：/brand-guidelines 这个文档需要符合Anthropic的视觉规范，帮我处理一下",
+    "anaconda终端的使用技巧": "查看自己的虚拟环境列表的指令：conda env list"
+}
